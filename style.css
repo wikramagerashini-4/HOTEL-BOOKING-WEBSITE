@@ -1,0 +1,345 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: #102a43;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.hero {
+    background-color: #dce6f1;
+    height: 400px;
+    text-align: center;
+    padding-top: 120px;
+}
+
+.hero h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background-color: #102a43;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+footer {
+    background-color: #102a43;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.about {
+    padding: 60px;
+    text-align: center;
+    background-color: #f4f7fa;
+}
+
+.about h2 {
+    font-size: 35px;
+    color: #102a43;
+    margin-bottom: 25px;
+}
+
+.about h3 {
+    font-size: 25px;
+    color: #102a43;
+    margin-top: 35px;
+    margin-bottom: 15px;
+}
+
+.about p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.rooms {
+    padding: 50px;
+    text-align: center;
+    background-color: #f4f7fa;
+}
+
+.rooms h2 {
+    font-size: 35px;
+    color: #102a43;
+    margin-bottom: 40px;
+}
+
+.room-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.room-card {
+    background-color: white;
+    width: 280px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.room-card h3 {
+    color: #102a43;
+    margin-bottom: 20px;
+}
+
+.room-card p {
+    margin-bottom: 20px;
+}
+
+.room-card h4 {
+    margin-bottom: 25px;
+    color: #b8860b;
+}
+
+.booking {
+    padding: 40px;
+    background-color: #f4f7fa;
+    text-align: center;
+}
+
+.booking h2 {
+    font-size: 35px;
+    color: #102a43;
+    margin-bottom: 30px;
+}
+
+.booking form {
+    background-color: white;
+    max-width: 500px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.booking label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.booking input,
+.booking select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.booking button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    background-color: #102a43;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.booking button:hover {
+    background-color: #b8860b;
+}
+
+.contact {
+    padding: 50px;
+    text-align: center;
+    background-color: #f4f7fa;
+}
+
+.contact h2 {
+    font-size: 35px;
+    color: #102a43;
+    margin-bottom: 15px;
+}
+
+.contact-info {
+    margin: 30px auto;
+    line-height: 2;
+}
+
+.contact-info h3 {
+    color: #102a43;
+    margin-bottom: 15px;
+}
+
+.contact form {
+    background-color: white;
+    max-width: 500px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.contact form h3 {
+    text-align: center;
+    color: #102a43;
+    margin-bottom: 20px;
+}
+
+.contact label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+.contact button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    background-color: #102a43;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.contact button:hover {
+    background-color: #b8860b;
+}
+
+.login,
+.register {
+    padding: 50px;
+    background-color: #f4f7fa;
+    text-align: center;
+}
+
+.login h2,
+.register h2 {
+    font-size: 32px;
+    color: #102a43;
+    margin-bottom: 30px;
+}
+
+.login form,
+.register form {
+    background-color: white;
+    max-width: 450px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.login label,
+.register label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.login input,
+.register input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.login button,
+.register button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 25px;
+    background-color: #102a43;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.login button:hover,
+.register button:hover {
+    background-color: #b8860b;
+}
+
+.login p,
+.register p {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.login a,
+.register a {
+    color: #102a43;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 12px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #b8860b;
+    border-radius: 5px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.room-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
